@@ -28,6 +28,6 @@ setup astrometry_net_data -t <your login name>
 5. link the calexp output dataset to the local directory
 cd ../..
 ln -s /sps/lsst/data/CFHT/output output
-6. Execute, with 2 options 
-- use a visit list in a file run.list (exemple in /sps/lsst/dev/boutigny/CFHT/run.list) and execute simAstromTest.py output @run.list
-- use the command line to define the visits to match astrometrically : simAstromTest.py output --id visit=845346 ccd=0..3 --id visit=849375 ccd=0..3 --id visit=849376 ccd=0..3
+6. Execute, with 2 options:
+  - use a visit list in a file run.list (exemple in /sps/lsst/dev/boutigny/CFHT/run.list) and execute simAstromTest.py output @run.list
+  - use the command line to define the visits to match astrometrically : simAstromTest.py output --id visit=845346 ccd=0..3 --id visit=849375 ccd=0..3 --id visit=849376 ccd=0..3
