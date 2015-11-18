@@ -14,7 +14,7 @@ Welcome to the meas_simastrom wiki! Here is a quick tutorial to get started, inc
     cd obs_cfht  
     setup -k -r .  
     scons   (there is an innocuous runtime error when running the test executable)  
-    eups declare -r . -t <your login name>  
+    eups declare -r . -t \<your login name\>  
     #compile meas_simastrom  
     cd ../meas_simastrom  
     setup -k -r .  
@@ -22,9 +22,9 @@ Welcome to the meas_simastrom wiki! Here is a quick tutorial to get started, inc
     eups declare -r . -t \<your login name\>
 4. Setup the LSST stack including the local versions of the packages  
     setup obs_cfht -t fabio  
-    setup meas_simastrom -t <your login name>  
+    setup meas_simastrom -t \<your login name\>  
     ln -s /sps/lsst/data/astrometry_net_data .  (this contains a CFHT-Deep subdirectory)  
-    setup astrometry_net_data -t <your login name>  
+    setup astrometry_net_data -t \<your login name\>  
 5. link the calexp output dataset to the local directory  
     cd ../..  
     ln -s /sps/lsst/data/CFHT/output output  
