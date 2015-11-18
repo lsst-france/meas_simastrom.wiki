@@ -19,7 +19,7 @@ Welcome to the meas_simastrom wiki! Here is a quick tutorial to get started, inc
     cd ../meas_simastrom  
     setup -k -r .  
     scons opt=3  
-    eups declare -r . -t <your login name>
+    eups declare -r . -t \<your login name\>
 4. Setup the LSST stack including the local versions of the packages  
     setup obs_cfht -t fabio  
     setup meas_simastrom -t <your login name>  
